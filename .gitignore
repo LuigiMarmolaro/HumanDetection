@@ -1,0 +1,14 @@
+# Android / Gradle build output
+app/build/
+build/
+.gradle/
+
+# Local SDK path (machine-specific — create your own; see README §2)
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
